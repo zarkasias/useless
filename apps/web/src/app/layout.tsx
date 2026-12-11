@@ -158,21 +158,6 @@ function Footer() {
               />
             </a>
 
-            <a
-              href="https://viberank.dev/apps/Useless%20Achievements"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="https://viberank.dev/badge?app=Useless%20Achievements&theme=dark"
-                width={185}
-                height={40}
-                className="h-10 w-auto"
-                alt="Useless Achievements on VibeRank"
-              />
-            </a>
-
             {/* <a
               href="https://tinyhunt.dev/projects/useless-achievements?utm_source=badge"
               target="_blank"

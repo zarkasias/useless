@@ -142,9 +142,6 @@ describe("RootLayout", () => {
       page.querySelector('img[alt="Useless Achievements on Product Hunt"]'),
     ).not.toBeNull();
     expect(
-      page.querySelector('img[alt="Useless Achievements on VibeRank"]'),
-    ).not.toBeNull();
-    expect(
       page.querySelector(
         'nav[aria-label="Social media"] a[href="https://www.instagram.com/uselessachievements/"]',
       ),
@@ -154,7 +151,7 @@ describe("RootLayout", () => {
       page.querySelectorAll('footer a[target="_blank"]'),
     );
 
-    expect(externalLinks).toHaveLength(3);
+    expect(externalLinks).toHaveLength(2);
 
     for (const link of externalLinks) {
       const rel = link.getAttribute("rel")?.split(/\s+/) ?? [];
